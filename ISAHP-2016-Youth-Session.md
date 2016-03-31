@@ -1,4 +1,3 @@
-# ISAHP 2016 Youth Session
 This is the landing page for resources surrounding the youth session at [ISAHP 2016](http://isahp.org). This session of the conference is for youth to present their AHP inspired research and/or applications.
 
 In addition, this github project contains the source code for a web application that is currently deployed at
