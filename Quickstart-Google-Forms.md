@@ -22,12 +22,8 @@ This document consists of the following sections:
 
 </ol>
 
-[abc](#helpme)
 
-<h3><a id="background" class="anchor" href="#background" aria-hidden="true">
-<span aria-hidden="true" class="octicon octicon-link"></span></a>
-1. Background Material
-</h3>
+### Background ##
 AHP is a multicriterion decision method developed by Dr. Saaty in the 1970's.
 It has several pieces to it, including a method of breaking down complex
 decisions into simpler elements, the decision hierarchy.  In addition there
