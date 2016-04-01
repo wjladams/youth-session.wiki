@@ -13,13 +13,13 @@ This document consists of the following sections:
 <ol>
   <li><a href="#1-background">Background</a>
   <li><a href="#2-how-to-pick-an-interesting-problem">How to pick an interesting problem.</a>
-  <li><a href="#choose-alts">How to choose alternatives.</a>
-  <li><a href="#gform-start">Getting started with Google Forms.</a>
-  <li><a href="#gform-create">Create the Google Form Questionnaire.</a>
-  <li><a href="#gform-setup">Configuring the Google Form.</a>
-  <li><a href="#gsheet-setup">Configuring the Google Spreadsheet of Responses.</a>
-  <li><a href="#results">Seeing the results.</a>
-
+  <li><a href="#3-how-to-choose-alternatives">How to choose alternatives.</a>
+  <li><a href="#4-getting-started-with-google-forms">Getting started with Google Forms.</a>
+  <li><a href="#5-create-the-google-form-questionnaire">Create the Google Form Questionnaire.</a>
+  <li><a href="#6-configuring-the-google-form">Configuring the Google Form.</a>
+  <li><a href="#7-configuring-the-google-spreadsheet-of-responses">Configuring the Google Spreadsheet of Responses.</a>
+  <li><a href="#8-seeing-the-results">Seeing the results.</a>
+  <li><a href="#9-getting-help">Getting Help</a>
 </ol>
 
 
@@ -79,10 +79,8 @@ taking into consideration if folks really like or hate a particular type.
       and similarities between group opinions.  For instance, perhaps girls prefer
       Rock music and boys prefer Classical in your group.
   </ol>
-<h3><a id="choose-alts" class="anchor" href="#choose-alts" aria-hidden="true">
-<span aria-hidden="true" class="octicon octicon-link"></span></a>
-3. How to choose alternatives
-</h3>
+### 3. How to choose alternatives
+
 Once we have the question formulated, and a preliminary set of alternative, i.e.
 a set of things we want to know folks preferences about, try to follow these
 rules for your alternative names.
@@ -100,10 +98,9 @@ rules for your alternative names.
     can choose a limited selection of pairwise comparisons to perform and still
     arrive at valid results.
 </ol>
-<h3><a id="gform-start" class="anchor" href="#gform-start" aria-hidden="true">
-<span aria-hidden="true" class="octicon octicon-link"></span></a>
-4. Getting started with Google Forms.
-</h3>
+
+### 4. Getting started with Google Forms
+
 In order to use google forms to make a questionnaire, you <u>must</u> have
 a google account.  If you do not already have one, you can create one
 by following this link <a href="https://accounts.google.com/signup">Google
@@ -116,10 +113,9 @@ Several quick start guides to google forms can be found, some of which are:
   <li><a href="https://www.uaa.alaska.edu/studentaffairs/advancingstaffexcellence/upload/Google-Form-Tutorial.pdf">
     Quick Intro To Google Forms via University of Alaska</a>
 </ul>
-<h3><a id="gform-create" class="anchor" href="#gform-create" aria-hidden="true">
-<span aria-hidden="true" class="octicon octicon-link"></span></a>
-5. Create the google form questionnaire
-</h3>
+
+### 5. Create the google form questionnaire
+
 Your google form should have two types of questions: <u>Demographic</u> and
 <u>Pairwise</u>, plus a question for the name of the participant.  Demographic
 questions are simply questions that give you information about the respondent.
@@ -157,10 +153,9 @@ format.
       <li> Because "equal" is a keyword used, please do not use an alternative with the
         word "equal" in its name!
     </ul>
-<h3><a id="gform-setup" class="anchor" href="#gform-setup" aria-hidden="true">
-<span aria-hidden="true" class="octicon octicon-link"></span></a>
-6. Configuring the Google Form
-</h3>
+
+### 6. Configuring the Google Form
+
 Once you have completed the previous step, you can immediately begin to
 solicit responses from your participants.  However, in order to use those
 responses, we need to configure your google form to export the results
@@ -173,10 +168,9 @@ to a google spreadsheet.  To do this:
 </ol>
 That is it!  Next we need to configure that spreadsheet, so that we can
 access it to do calculations.
-<h3><a id="gsheet-setup" class="anchor" href="#gsheet-setup" aria-hidden="true">
-<span aria-hidden="true" class="octicon octicon-link"></span></a>
-7. Configuring the Google Spreadsheet of Responses
-</h3>
+
+### 7. Configuring the Google Spreadsheet of Responses
+
 In the previous step, you told your google form to output the results to
 a google spreadsheet.  Next we need to configure that spreadsheet to be readable
 by the pairwise comparison web app.
@@ -189,10 +183,9 @@ by the pairwise comparison web app.
   <li>In the popup leave everything as is, and simply click the publish button.
   <li>Copy the link from that popup, as it is needed for the next step.
 </ol>
-<h3><a id="results" class="anchor" href="#results" aria-hidden="true">
-<span aria-hidden="true" class="octicon octicon-link"></span></a>
-8. Seeing the results
-</h3>
+
+### 8. Seeing the results
+
 To see the results, use the link to the published google spreadsheet you got
 from the last step.  The steps are:
 <ol>
@@ -212,10 +205,8 @@ You can also send the URL to the google spreadsheet directly by doing the follow
     which is a much nicer URL.
 </ol>
 
-<h3><a id="help" class="anchor" href="#help" aria-hidden="true">
-<span aria-hidden="true" class="octicon octicon-link"></span></a>
-9. Getting help
-</h3>
+### 9. Getting help
+
 There are several methods available for getting help:
 <ul>
   <li>Email questions to <a href="mailto://youth@isahp.org">youth@isahp.org</a>
