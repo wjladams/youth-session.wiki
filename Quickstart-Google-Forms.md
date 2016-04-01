@@ -22,6 +22,8 @@ This document consists of the following sections:
 
 </ol>
 
+[](#helpme)
+
 <h3><a id="background" class="anchor" href="#background" aria-hidden="true">
 <span aria-hidden="true" class="octicon octicon-link"></span></a>
 1. Background Material
@@ -231,3 +233,4 @@ There are several methods available for getting help:
     github here</a>.  You can submit bugs at the <a href="https://github.com/wjladams/youth-isahp/issues">
       github bug submission page for the project</a>.
 </ul>
+[Header Time](#helpme)
