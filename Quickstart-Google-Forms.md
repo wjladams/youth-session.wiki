@@ -11,8 +11,8 @@ Outline of Quickstart Document
 </h3>
 This document consists of the following sections:
 <ol>
-  <li><a href="#background">Background</a>
-  <li><a href="#pick-problem">How to pick an interesting problem.</a>
+  <li><a href="#1-background">Background</a>
+  <li><a href="#2-how-to-pick-an-interesting-problem">How to pick an interesting problem.</a>
   <li><a href="#choose-alts">How to choose alternatives.</a>
   <li><a href="#gform-start">Getting started with Google Forms.</a>
   <li><a href="#gform-create">Create the Google Form Questionnaire.</a>
@@ -36,10 +36,7 @@ This tool only covers the pairwise comparison part of AHP theory.  However,
 this tool can be used to do multiple voter pairwise comparisons in an
 elegant and very visual method.
 
-<h3><a id="pick-problem" class="anchor" href="#pick-problem" aria-hidden="true">
-<span aria-hidden="true" class="octicon octicon-link"></span></a>
-2. How To Pick An Interesting Problem
-</h3>
+### 2. How To Pick An Interesting Problem
 Pairwise comparisons are used to find an individual's or group's opinion on
 a particular set of alternatives.  Pairwise comparisons not only let us find out
 an individual, or group's preferences, but how strong those preferences are.
