@@ -154,7 +154,7 @@ format.
         word "equal" in its name!
     </ul>
 
-### 6. Configuring the Google Form
+### 6. Configuring the Google Form 
 
 Once you have completed the previous step, you can immediately begin to
 solicit responses from your participants.  However, in order to use those
@@ -169,7 +169,7 @@ to a google spreadsheet.  To do this:
 That is it!  Next we need to configure that spreadsheet, so that we can
 access it to do calculations.
 
-### 7. Configuring the Google Spreadsheet of Responses
+### 7. Configuring the Google Spreadsheet of Responses 
 
 In the previous step, you told your google form to output the results to
 a google spreadsheet.  Next we need to configure that spreadsheet to be readable
