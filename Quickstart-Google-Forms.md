@@ -23,7 +23,7 @@ This document consists of the following sections:
 </ol>
 
 
-### Background ##
+### 1. Background ##
 AHP is a multicriterion decision method developed by Dr. Saaty in the 1970's.
 It has several pieces to it, including a method of breaking down complex
 decisions into simpler elements, the decision hierarchy.  In addition there
