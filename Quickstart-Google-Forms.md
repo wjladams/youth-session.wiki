@@ -153,6 +153,7 @@ format.
       <li> Because "equal" is a keyword used, please do not use an alternative with the
         word "equal" in its name!
     </ul>
+</ul>
 
 ### 6. Configuring the Google Form 
 
