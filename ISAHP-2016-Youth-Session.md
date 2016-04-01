@@ -6,6 +6,7 @@ http://bit.ly/isahp2016-youth-app, and for a Jupyter notebook to perform similar
 # Resources
 * [FAQ](faq)
 * [Sample Project Ideas](Sample Project Ideas)
+* [Quickstart Google Forms](Quickstart Google Forms)
 
 # Quick Sample Questionnaire
 <img src="https://github.com/wjladams/youth-isahp/blob/master/QuestionnaireSimplified/SampleAHPQuestionnaire.jpg" width="256"/>
