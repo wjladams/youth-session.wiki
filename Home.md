@@ -10,6 +10,7 @@ either the results of a google forms questionnaire, or an excel spreadsheet of v
 2. A python powered Jupyter notebook to perform similar calculations.
 
 # Resources
+* [Quick Start Guide](Quick Start) a guide to quickly start your project.
 * [FAQ](faq)
 * [Sample Project Ideas](Sample Project Ideas)
 * [Details of Using Google Forms](Details of Using Google Forms)
