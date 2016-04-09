@@ -12,8 +12,9 @@ either the results of a google forms questionnaire, or an excel spreadsheet of v
 # Resources
 * [Quick Start Guide](Quick Start) a guide to quickly start your project.
 * [FAQ](faq)
-* [Sample Project Ideas](Sample Project Ideas)
+* [Sample Projects](Sample Projects)
 * [Details of Using Google Forms](Details of Using Google Forms)
+* [More Sample Project Ideas](More Sample Project Ideas)
 
 ### Quick Sample Questionnaire
 The following is a copy of the questionnaire that Will Adams used to figure out the preferences of
