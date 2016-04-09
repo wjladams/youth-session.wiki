@@ -1,3 +1,6 @@
+All of these project ideas could use our [Quick Start](Quick Start) method to get your questionnaire setup by our volunteer students, and you could visualize the results using our SimpleAHP application.  When you follow the
+[Quick Start](Quick Start) you will be sent a link to our SimpleAHP application that uses your data.
+
 ## 1. Music Preferences
 
 * __Questionnaire:__ http://tiny.cc/youthAHPIn3
