@@ -4,7 +4,7 @@
 
 2. **Are there sample project ideas for interested participants?**
 
-    Yes there are! They can be found at [Project Ideas](Project Ideas).
+    Yes there are! They can be found at [Sample Project](Sample Projects).  In addition we have [More Sample Project Ideas](More Sample Project Ideas) available.
 
 3. **Can I find a sample pairwise questionnaire?**
 
