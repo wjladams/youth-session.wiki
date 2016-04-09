@@ -25,4 +25,4 @@ If you are running Ubuntu or another Linux based operating system, your package 
 Once you have Github Desktop installed, getting our source code is easy.
 
 1. Go to <https://github.com/wjladams/youth-isahp>
-2. In the upper right corner is the icon 
+2. In the upper right corner is the icon ![clone](github.clone.png)
