@@ -11,6 +11,7 @@ either the results of a google forms questionnaire, or an excel spreadsheet of v
 
 # Resources
 Start looking here for resources and information.
+* [What is AHP?](What is AHP?): this is a quick introduction to AHP for folks new to the subject.
 * [Sample Projects](Sample Projects) Sample project ideas that use our SimpleAHP web application.
 * [Quick Start Guide](Quick Start) a guide to quickly start your project.
 * [FAQ](faq)
