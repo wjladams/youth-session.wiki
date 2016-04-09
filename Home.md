@@ -10,9 +10,13 @@ either the results of a google forms questionnaire, or an excel spreadsheet of v
 2. A python powered Jupyter notebook to perform similar calculations.
 
 # Resources
+Start looking here for resources and information.
+* [Sample Projects](Sample Projects) Sample project ideas that use our SimpleAHP web application.
 * [Quick Start Guide](Quick Start) a guide to quickly start your project.
 * [FAQ](faq)
-* [Sample Projects](Sample Projects)
+
+# More Resources
+These resources are a bit more detailed.
 * [Details of Using Google Forms](Details of Using Google Forms)
 * [More Sample Project Ideas](More Sample Project Ideas)
 
