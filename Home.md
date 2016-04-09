@@ -15,6 +15,7 @@ Start looking here for resources and information.
 * [Sample Projects](Sample Projects) Sample project ideas that use our SimpleAHP web application.
 * [Quick Start Guide](Quick Start) a guide to quickly start your project.
 * [FAQ](faq)
+* [Python Project Quick Start](Python Project Quick Start): This is a guide to start using the Python code developed by Devin Tamayo.
 
 # More Resources
 These resources are a bit more detailed.
