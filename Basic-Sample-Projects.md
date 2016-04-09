@@ -1,7 +1,7 @@
 ## 1. Music Preferences
 
-__Questionnaire:__ http://tiny.cc/youthAHPIn3
-__Results:__ http://tiny.cc/youthAHPOut3
+* __Questionnaire:__ http://tiny.cc/youthAHPIn3
+* __Results:__ http://tiny.cc/youthAHPOut3
 
 The question is, what type of Music do your participants prefer, and how strongly do they prefer those types.  Doing pairwise comparisons on large set of options is time consuming, so it is best to restrict to 4-6 options.  For this example we are going to restrict to 4 options:
 
