@@ -1,6 +1,6 @@
 1. **What is AHP?**
 
-    We have a quick introduction page at [What is AHP?](What is AHP?) to get you started understanding AHP.  In addition, there are many more detailed introductions to the subject available online, for instance [Wikipdedia's AHP Page](https://en.wikipedia.org/wiki/Analytic_hierarchy_process).
+    We have a quick introduction page at [What is AHP?](What is AHP) to get you started understanding AHP.  In addition, there are many more detailed introductions to the subject available online, for instance [Wikipdedia's AHP Page](https://en.wikipedia.org/wiki/Analytic_hierarchy_process).
 
 1. **Who can attend the ISAHP 2016 Youth Session?**
 
